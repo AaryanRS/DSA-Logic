@@ -1,4 +1,10 @@
-# Real-world use: Heap / Priority Queue → Server task scheduler
+"""
+Real-world use:
+Heap / Priority Queue → Task scheduler.
+
+Tasks are processed based on priority, so the
+highest-priority task can be handled first.
+"""
 
 import heapq
 
